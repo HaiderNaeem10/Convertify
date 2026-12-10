@@ -1,0 +1,8 @@
+.git
+.gitignore
+.env
+.env.*
+dist
+uploads
+node_modules
+README.md
