@@ -2,6 +2,8 @@
 
 Convertify converts documents locally with LibreOffice and offers optional AI-assisted PDF/Word-to-PowerPoint creation using a hosted, OpenAI-compatible API.
 
+**Live demo:** [Convertify on Netlify](https://convertify-haidernaeem10-demo-2026121.netlify.app/)
+
 ## Manual: run locally with XAMPP
 
 1. Install PHP 8.2+, LibreOffice, and XAMPP.
